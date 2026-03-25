@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> My First Webpage</title>
+<style>
+body{
+   background-color:lightblue;
+   font-family:Arial:
+}
+h1{
+  color:darkblue;
+  text-align:center;
+ }
+p{
+  font-size:16px;
+  color:black;
+}
+u1{
+  backround-color:white;
+  width:200 px;
+  padding:10 px;
+}
+</style>
+</head>
+<body>
+<h1>My first Webpage</h1>
+<p>
+welcome to my webpage.This webpage is created using basic HTML & CSS
+</p>
+<h2>Subject I Like</he>
+<u1>
+  <li> HTML></li>
+  <li> CSS</li>
+  <li> Linux</li>
+  </u1>
+  </body>
+  </html>
